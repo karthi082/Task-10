@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Article (Grammar)</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    line-height: 1.6;
+}
+
+h1{
+    border-bottom: 1px solid #ccc;
+}
+
+.section{
+    margin-top: 30px;
+}
+
+.box{
+    background:#f9f9f9;
+    padding:15px;
+    border-left:4px solid #4a90e2;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Article (grammar)</h1>
+<p><i>From Wikipedia, the free encyclopedia</i></p>
+
+<p>
+In grammar, an <b>article</b> is a word used with a noun to show whether the noun
+is specific or general. Articles are a part of speech.
+</p>
+
+<p>
+In English, <b>the</b> is the definite article and <b>a / an</b> are indefinite articles.
+</p>
+
+<div class="section">
+<h2>Types of Article</h2>
+
+<div class="box">
+<h3>Definite Article</h3>
+<p>
+A definite article refers to a specific noun that is known to the speaker.
+</p>
+
+<ol>
+<li>Give me <b>the</b> book.</li>
+<li>Give me <b>a</b> book.</li>
+</ol>
+
+<p>
+Here, <b>the</b> book means a particular book, while <b>a</b> book means any book.
+</p>
+</div>
+</div>
+
+</body>
+</html>
